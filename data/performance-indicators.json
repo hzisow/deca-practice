@@ -1,0 +1,670 @@
+{
+  "event": "Principles of Finance",
+  "description": "The Principles of Finance event involves a role-play using concepts associated with careers in accounting, banking services, business finance, insurance, and securities and investments. This event is designed for first-year DECA members enrolled in introductory-level finance courses.",
+  "format": {
+    "performanceIndicators": 4,
+    "allFromSameInstructionalArea": true,
+    "prepTime": 10,
+    "presentationTime": 10
+  },
+  "tiers": {
+    "tier1": {
+      "name": "Business Administration Core",
+      "instructionalAreas": {
+        "business_law": {
+          "name": "Business Law",
+          "code": "BL",
+          "performanceIndicators": [
+            {
+              "id": "BL-001",
+              "text": "Comply with the spirit and intent of laws and regulations",
+              "level": "PQ",
+              "description": "Understanding the importance of following both the letter and spirit of business laws and regulations to maintain ethical standards."
+            },
+            {
+              "id": "BL-002",
+              "text": "Discuss the nature of law and sources of law in the United States",
+              "level": "PQ",
+              "description": "Understanding the origins of law including constitutional, statutory, administrative, and common law that form the foundation of the U.S. legal system."
+            },
+            {
+              "id": "BL-003",
+              "text": "Describe the nature of legally binding contracts",
+              "level": "PQ",
+              "description": "Understanding the elements required for a valid contract: offer, acceptance, consideration, capacity, and legality."
+            },
+            {
+              "id": "BL-004",
+              "text": "Describe the nature of legal procedure",
+              "level": "CS",
+              "description": "Understanding civil and criminal proceedings, court systems, and the steps involved in legal disputes."
+            },
+            {
+              "id": "BL-005",
+              "text": "Discuss the nature of debtor-creditor relationships",
+              "level": "CS",
+              "description": "Understanding the rights and obligations that exist between those who owe money and those to whom money is owed."
+            },
+            {
+              "id": "BL-006",
+              "text": "Explain the nature of agency relationships",
+              "level": "CS",
+              "description": "Understanding how one party (agent) can act on behalf of another party (principal) in business transactions."
+            },
+            {
+              "id": "BL-007",
+              "text": "Discuss the nature of environmental law",
+              "level": "CS",
+              "description": "Understanding regulations designed to protect the environment and how they impact business operations."
+            },
+            {
+              "id": "BL-008",
+              "text": "Discuss the role of administrative law",
+              "level": "CS",
+              "description": "Understanding how government agencies create and enforce regulations that affect business practices."
+            }
+          ]
+        },
+        "communication_skills": {
+          "name": "Communication Skills",
+          "code": "CO",
+          "performanceIndicators": [
+            {
+              "id": "CO-001",
+              "text": "Identify sources of career information",
+              "level": "PQ",
+              "description": "Knowing where to find reliable information about careers in finance, including professional organizations, government resources, and industry publications."
+            },
+            {
+              "id": "CO-002",
+              "text": "Explain the nature of effective verbal communications",
+              "level": "PQ",
+              "description": "Understanding the principles of clear, professional verbal communication including tone, clarity, and audience awareness."
+            },
+            {
+              "id": "CO-003",
+              "text": "Demonstrate active listening skills",
+              "level": "PQ",
+              "description": "Showing the ability to fully concentrate on, understand, and respond to a speaker through focused attention and feedback."
+            },
+            {
+              "id": "CO-004",
+              "text": "Explain the nature of effective written communications",
+              "level": "PQ",
+              "description": "Understanding how to create clear, concise, and professional business documents and correspondence."
+            },
+            {
+              "id": "CO-005",
+              "text": "Handle telephone calls in a businesslike manner",
+              "level": "PQ",
+              "description": "Demonstrating professional phone etiquette including greeting, message-taking, and call management."
+            },
+            {
+              "id": "CO-006",
+              "text": "Make oral presentations",
+              "level": "CS",
+              "description": "Delivering clear, organized, and compelling presentations on business and finance topics."
+            }
+          ]
+        },
+        "customer_relations": {
+          "name": "Customer Relations",
+          "code": "CR",
+          "performanceIndicators": [
+            {
+              "id": "CR-001",
+              "text": "Explain the nature of positive customer relations",
+              "level": "PQ",
+              "description": "Understanding how building and maintaining strong relationships with customers leads to business success and client retention."
+            },
+            {
+              "id": "CR-002",
+              "text": "Demonstrate a customer-service mindset",
+              "level": "PQ",
+              "description": "Showing a proactive approach to meeting and exceeding customer expectations in all interactions."
+            },
+            {
+              "id": "CR-003",
+              "text": "Explain the role of customer service in positioning/image",
+              "level": "CS",
+              "description": "Understanding how quality customer service shapes brand perception and competitive positioning."
+            },
+            {
+              "id": "CR-004",
+              "text": "Describe factors that contribute to customer loyalty",
+              "level": "CS",
+              "description": "Identifying the elements such as trust, consistency, value, and personal connection that keep customers coming back."
+            },
+            {
+              "id": "CR-005",
+              "text": "Determine ways to reinforce the company's image through employee performance",
+              "level": "CS",
+              "description": "Understanding how individual employee behavior directly impacts the public perception of the organization."
+            }
+          ]
+        },
+        "economics": {
+          "name": "Economics",
+          "code": "EC",
+          "performanceIndicators": [
+            {
+              "id": "EC-001",
+              "text": "Distinguish between economic goods and services",
+              "level": "PQ",
+              "description": "Understanding the difference between tangible goods and intangible services in economic systems."
+            },
+            {
+              "id": "EC-002",
+              "text": "Explain the concept of economic resources",
+              "level": "PQ",
+              "description": "Understanding the four factors of production: land, labor, capital, and entrepreneurship."
+            },
+            {
+              "id": "EC-003",
+              "text": "Describe the concepts of supply and demand",
+              "level": "PQ",
+              "description": "Understanding how the interaction of supply and demand determines market prices and quantities."
+            },
+            {
+              "id": "EC-004",
+              "text": "Explain the principle of diminishing returns",
+              "level": "PQ",
+              "description": "Understanding that adding more of one input while holding others constant eventually yields decreasing additional output."
+            },
+            {
+              "id": "EC-005",
+              "text": "Describe the concept of price stability as an economic measure",
+              "level": "PQ",
+              "description": "Understanding why stable prices are important for economic health and how they are measured."
+            },
+            {
+              "id": "EC-006",
+              "text": "Explain the concept of gross domestic product (GDP)",
+              "level": "PQ",
+              "description": "Understanding GDP as the total value of all goods and services produced within a country in a specific time period."
+            },
+            {
+              "id": "EC-007",
+              "text": "Describe the economic impact of inflation",
+              "level": "CS",
+              "description": "Understanding how the general rise in price levels affects purchasing power, savings, and business decisions."
+            },
+            {
+              "id": "EC-008",
+              "text": "Explain the concept of fiscal policies",
+              "level": "CS",
+              "description": "Understanding how government spending and taxation decisions affect the economy."
+            },
+            {
+              "id": "EC-009",
+              "text": "Explain the concept of monetary policy",
+              "level": "CS",
+              "description": "Understanding how central banks use interest rates and money supply to influence economic activity."
+            },
+            {
+              "id": "EC-010",
+              "text": "Describe the economic impact of interest-rate fluctuations",
+              "level": "CS",
+              "description": "Understanding how changes in interest rates affect borrowing, spending, investment, and overall economic activity."
+            },
+            {
+              "id": "EC-011",
+              "text": "Determine the relationship between government and business",
+              "level": "CS",
+              "description": "Understanding how government regulation, policy, and spending impact business operations and the economy."
+            },
+            {
+              "id": "EC-012",
+              "text": "Explain the nature of global trade",
+              "level": "CS",
+              "description": "Understanding international commerce, trade agreements, tariffs, and how global trade affects domestic economies."
+            }
+          ]
+        },
+        "emotional_intelligence": {
+          "name": "Emotional Intelligence",
+          "code": "EI",
+          "performanceIndicators": [
+            {
+              "id": "EI-001",
+              "text": "Describe the nature of emotional intelligence",
+              "level": "PQ",
+              "description": "Understanding the five components of emotional intelligence: self-awareness, self-regulation, motivation, empathy, and social skills."
+            },
+            {
+              "id": "EI-002",
+              "text": "Demonstrate ethical work habits",
+              "level": "PQ",
+              "description": "Consistently displaying honesty, integrity, and professionalism in all workplace activities."
+            },
+            {
+              "id": "EI-003",
+              "text": "Demonstrate responsible behavior",
+              "level": "PQ",
+              "description": "Taking ownership of actions, meeting obligations, and showing reliability in the workplace."
+            },
+            {
+              "id": "EI-004",
+              "text": "Explain the concept of accountability",
+              "level": "PQ",
+              "description": "Understanding the obligation to accept responsibility for one's actions and their outcomes."
+            },
+            {
+              "id": "EI-005",
+              "text": "Demonstrate self-control",
+              "level": "PQ",
+              "description": "Managing emotions and impulses appropriately in professional settings, especially under stress."
+            },
+            {
+              "id": "EI-006",
+              "text": "Demonstrate initiative",
+              "level": "PQ",
+              "description": "Taking action proactively without being directed, identifying opportunities and acting on them."
+            }
+          ]
+        },
+        "financial_analysis": {
+          "name": "Financial Analysis",
+          "code": "FA",
+          "performanceIndicators": [
+            {
+              "id": "FA-001",
+              "text": "Explain the concept of accounting",
+              "level": "PQ",
+              "description": "Understanding accounting as the systematic recording, reporting, and analysis of financial transactions of a business."
+            },
+            {
+              "id": "FA-002",
+              "text": "Describe the nature of cash flow statements",
+              "level": "PQ",
+              "description": "Understanding how cash flow statements show the inflows and outflows of cash in operating, investing, and financing activities."
+            },
+            {
+              "id": "FA-003",
+              "text": "Explain the role of finance in business",
+              "level": "PQ",
+              "description": "Understanding how finance provides the capital needed for business operations and growth through planning, obtaining, and managing funds."
+            },
+            {
+              "id": "FA-004",
+              "text": "Describe the nature of budgets",
+              "level": "PQ",
+              "description": "Understanding budgets as financial plans that estimate income and expenses over a specific period to guide business decisions."
+            },
+            {
+              "id": "FA-005",
+              "text": "Explain the need to save and invest",
+              "level": "PQ",
+              "description": "Understanding the importance of setting aside money for future needs and growing wealth through various investment vehicles."
+            },
+            {
+              "id": "FA-006",
+              "text": "Describe types of financial-services providers",
+              "level": "PQ",
+              "description": "Understanding the different institutions that provide financial services: banks, credit unions, insurance companies, brokerage firms, and investment companies."
+            },
+            {
+              "id": "FA-007",
+              "text": "Explain the nature of balance sheets",
+              "level": "CS",
+              "description": "Understanding the financial statement that reports a company's assets, liabilities, and shareholders' equity at a specific point in time."
+            },
+            {
+              "id": "FA-008",
+              "text": "Describe the nature of income statements",
+              "level": "CS",
+              "description": "Understanding the financial statement that reports a company's revenues, expenses, and profit over a period of time."
+            }
+          ]
+        },
+        "information_management": {
+          "name": "Information Management",
+          "code": "NF",
+          "performanceIndicators": [
+            {
+              "id": "NF-001",
+              "text": "Describe the nature of information management",
+              "level": "PQ",
+              "description": "Understanding the collection, organization, storage, and retrieval of data to support business decision-making."
+            },
+            {
+              "id": "NF-002",
+              "text": "Explain the role of information systems",
+              "level": "PQ",
+              "description": "Understanding how technology systems collect, process, store, and distribute information to support operations and management."
+            },
+            {
+              "id": "NF-003",
+              "text": "Discuss principles of computer systems",
+              "level": "PQ",
+              "description": "Understanding the hardware, software, and networking fundamentals that enable business computing."
+            },
+            {
+              "id": "NF-004",
+              "text": "Explain the concept of business ethics in information management",
+              "level": "CS",
+              "description": "Understanding the ethical responsibilities related to data privacy, security, and proper use of information."
+            },
+            {
+              "id": "NF-005",
+              "text": "Describe the scope of the Internet",
+              "level": "PQ",
+              "description": "Understanding how the Internet functions as a global network for communication, commerce, and information sharing."
+            }
+          ]
+        },
+        "marketing": {
+          "name": "Marketing",
+          "code": "MK",
+          "performanceIndicators": [
+            {
+              "id": "MK-001",
+              "text": "Explain marketing and its importance in a global economy",
+              "level": "PQ",
+              "description": "Understanding marketing as the process of creating, communicating, and delivering value to customers in domestic and international markets."
+            },
+            {
+              "id": "MK-002",
+              "text": "Describe marketing functions and related activities",
+              "level": "PQ",
+              "description": "Understanding the core marketing functions: product/service management, pricing, promotion, distribution, selling, marketing-information management, and financing."
+            }
+          ]
+        },
+        "operations": {
+          "name": "Operations",
+          "code": "OP",
+          "performanceIndicators": [
+            {
+              "id": "OP-001",
+              "text": "Explain the nature of operations",
+              "level": "PQ",
+              "description": "Understanding how organizations manage the processes that transform resources into products and services."
+            },
+            {
+              "id": "OP-002",
+              "text": "Discuss the nature of quality management",
+              "level": "CS",
+              "description": "Understanding the approaches and systems used to ensure products and services meet established standards."
+            },
+            {
+              "id": "OP-003",
+              "text": "Describe the use of technology in operations",
+              "level": "CS",
+              "description": "Understanding how technology improves efficiency, accuracy, and productivity in business operations."
+            }
+          ]
+        },
+        "professional_development": {
+          "name": "Professional Development",
+          "code": "PD",
+          "performanceIndicators": [
+            {
+              "id": "PD-001",
+              "text": "Maintain awareness of current trends and issues",
+              "level": "PQ",
+              "description": "Staying informed about developments in the finance industry, economic conditions, and regulatory changes."
+            },
+            {
+              "id": "PD-002",
+              "text": "Set personal goals",
+              "level": "PQ",
+              "description": "Establishing clear, measurable objectives for professional growth and career advancement."
+            },
+            {
+              "id": "PD-003",
+              "text": "Demonstrate adaptability",
+              "level": "PQ",
+              "description": "Showing flexibility and willingness to adjust to changing circumstances, technologies, and requirements."
+            },
+            {
+              "id": "PD-004",
+              "text": "Participate in career planning",
+              "level": "PQ",
+              "description": "Actively exploring career options, developing skills, and making decisions to advance professional goals."
+            }
+          ]
+        },
+        "strategic_management": {
+          "name": "Strategic Management",
+          "code": "SM",
+          "performanceIndicators": [
+            {
+              "id": "SM-001",
+              "text": "Explain the concept of management",
+              "level": "PQ",
+              "description": "Understanding the process of planning, organizing, leading, and controlling resources to achieve organizational goals."
+            },
+            {
+              "id": "SM-002",
+              "text": "Explain the nature of risk management",
+              "level": "CS",
+              "description": "Understanding the identification, assessment, and prioritization of risks followed by coordinated efforts to minimize their impact."
+            },
+            {
+              "id": "SM-003",
+              "text": "Describe the role of management in achieving organizational goals",
+              "level": "CS",
+              "description": "Understanding how managers coordinate resources, motivate employees, and make decisions to meet organizational objectives."
+            }
+          ]
+        }
+      }
+    },
+    "tier2": {
+      "name": "Finance Career Cluster",
+      "instructionalAreas": {
+        "financial_analysis_finance": {
+          "name": "Financial Analysis (Finance)",
+          "code": "FI",
+          "performanceIndicators": [
+            {
+              "id": "FI-001",
+              "text": "Discuss the nature of convergence/consolidation in the finance industry",
+              "level": "CS",
+              "description": "Understanding how financial institutions are merging services and how different sectors of the finance industry are combining."
+            },
+            {
+              "id": "FI-002",
+              "text": "Describe the relationship between economic conditions and financial markets",
+              "level": "CS",
+              "description": "Understanding how macroeconomic factors like GDP, unemployment, and inflation affect stock markets, bond markets, and other financial markets."
+            },
+            {
+              "id": "FI-003",
+              "text": "Explain the nature and scope of financial globalization",
+              "level": "CS",
+              "description": "Understanding the integration of financial markets worldwide and its effects on investment, trade, and economic policy."
+            },
+            {
+              "id": "FI-004",
+              "text": "Describe sources of securities information",
+              "level": "CS",
+              "description": "Knowing where to find reliable data about stocks, bonds, and other securities (e.g., SEC filings, financial news, analyst reports)."
+            },
+            {
+              "id": "FI-005",
+              "text": "Interpret securities tables",
+              "level": "CS",
+              "description": "Reading and understanding stock quotes, bond tables, and mutual fund data including price, yield, volume, and other key metrics."
+            },
+            {
+              "id": "FI-006",
+              "text": "Explain the nature of tax liability",
+              "level": "CS",
+              "description": "Understanding the legal obligation to pay taxes, types of taxes, and how tax liability is determined for individuals and businesses."
+            },
+            {
+              "id": "FI-007",
+              "text": "Identify speculative risks",
+              "level": "CS",
+              "description": "Recognizing risks that may result in either a gain or a loss, such as investments in stocks, real estate, or new business ventures."
+            },
+            {
+              "id": "FI-008",
+              "text": "Explain the concept of insurance",
+              "level": "PQ",
+              "description": "Understanding insurance as a risk management tool that transfers the financial burden of potential losses to an insurer."
+            },
+            {
+              "id": "FI-009",
+              "text": "Describe the concept of financial leverage",
+              "level": "CS",
+              "description": "Understanding the use of borrowed funds to increase potential return on investment and its associated risks."
+            },
+            {
+              "id": "FI-010",
+              "text": "Explain the time value of money",
+              "level": "CS",
+              "description": "Understanding that a dollar today is worth more than a dollar in the future due to its potential earning capacity."
+            },
+            {
+              "id": "FI-011",
+              "text": "Calculate the future value of money",
+              "level": "CS",
+              "description": "Using formulas and financial tools to determine what a current sum of money will be worth at a future date given a specific rate of return."
+            },
+            {
+              "id": "FI-012",
+              "text": "Explain the nature of financial record-keeping",
+              "level": "PQ",
+              "description": "Understanding the importance of maintaining accurate and organized financial records for compliance, analysis, and decision-making."
+            }
+          ]
+        },
+        "business_law_finance": {
+          "name": "Business Law (Finance)",
+          "code": "BL-F",
+          "performanceIndicators": [
+            {
+              "id": "BLF-001",
+              "text": "Discuss legal considerations in the finance industry",
+              "level": "CS",
+              "description": "Understanding the laws and regulations specific to financial services including SEC regulations, banking laws, and consumer protection."
+            },
+            {
+              "id": "BLF-002",
+              "text": "Discuss the effect of tax laws and regulations on financial transactions",
+              "level": "CS",
+              "description": "Understanding how federal, state, and local tax codes impact business decisions, investments, and financial planning."
+            },
+            {
+              "id": "BLF-003",
+              "text": "Discuss the nature and scope of compliance in the finance industry",
+              "level": "CS",
+              "description": "Understanding regulatory compliance requirements including anti-money laundering, Know Your Customer, and financial reporting standards."
+            }
+          ]
+        },
+        "economics_finance": {
+          "name": "Economics (Finance)",
+          "code": "EC-F",
+          "performanceIndicators": [
+            {
+              "id": "ECF-001",
+              "text": "Describe the concept of economies of scale",
+              "level": "CS",
+              "description": "Understanding how increasing production can lead to lower per-unit costs due to efficiency gains."
+            },
+            {
+              "id": "ECF-002",
+              "text": "Describe the economic conditions that impact the finance industry",
+              "level": "CS",
+              "description": "Understanding how factors like interest rates, inflation, unemployment, and GDP growth affect financial markets and institutions."
+            },
+            {
+              "id": "ECF-003",
+              "text": "Describe the role of money in the U.S. economy",
+              "level": "PQ",
+              "description": "Understanding the functions of money (medium of exchange, store of value, unit of account) and its role in economic activity."
+            },
+            {
+              "id": "ECF-004",
+              "text": "Explain the concept of interest rates",
+              "level": "PQ",
+              "description": "Understanding interest rates as the cost of borrowing money or the return on lending money, and how they are determined."
+            },
+            {
+              "id": "ECF-005",
+              "text": "Describe the role of financial institutions",
+              "level": "PQ",
+              "description": "Understanding how banks, credit unions, and other financial institutions facilitate economic activity through lending, deposits, and other services."
+            }
+          ]
+        },
+        "customer_relations_finance": {
+          "name": "Customer Relations (Finance)",
+          "code": "CR-F",
+          "performanceIndicators": [
+            {
+              "id": "CRF-001",
+              "text": "Explain the nature of customer service in the finance industry",
+              "level": "CS",
+              "description": "Understanding the unique aspects of serving financial services customers including trust, confidentiality, and fiduciary responsibility."
+            }
+          ]
+        },
+        "operations_finance": {
+          "name": "Operations (Finance)",
+          "code": "OP-F",
+          "performanceIndicators": [
+            {
+              "id": "OPF-001",
+              "text": "Explain the nature of financial planning",
+              "level": "CS",
+              "description": "Understanding the process of evaluating financial goals and creating strategies to achieve them."
+            },
+            {
+              "id": "OPF-002",
+              "text": "Describe types of financial markets (e.g., money market, capital market, insurance market, commodities markets)",
+              "level": "CS",
+              "description": "Understanding the different financial markets where various types of securities and financial instruments are traded."
+            },
+            {
+              "id": "OPF-003",
+              "text": "Maintain cash controls to track cash flow",
+              "level": "CS",
+              "description": "Understanding the procedures and systems used to monitor and manage the movement of cash in a business."
+            }
+          ]
+        },
+        "risk_management_finance": {
+          "name": "Risk Management (Finance)",
+          "code": "RM-F",
+          "performanceIndicators": [
+            {
+              "id": "RMF-001",
+              "text": "Explore risk control to understand its relationship to risk management",
+              "level": "CS",
+              "description": "Understanding techniques for minimizing, avoiding, transferring, or accepting risk in financial operations."
+            },
+            {
+              "id": "RMF-002",
+              "text": "Manage risk to protect a business's well-being",
+              "level": "CS",
+              "description": "Understanding the overall risk management process including identification, assessment, mitigation, and monitoring of risks."
+            },
+            {
+              "id": "RMF-003",
+              "text": "Implement safety procedures to minimize loss",
+              "level": "PQ",
+              "description": "Understanding and following procedures designed to protect assets, data, and personnel from harm."
+            },
+            {
+              "id": "RMF-004",
+              "text": "Implement security policies/procedures to minimize chance for loss",
+              "level": "PQ",
+              "description": "Understanding and implementing security measures to protect financial assets and information from theft or unauthorized access."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "twentyFirstCenturySkills": [
+    "Reason effectively and use systems thinking",
+    "Make judgments and decisions, and solve problems",
+    "Communicate clearly",
+    "Show evidence of creativity"
+  ]
+}

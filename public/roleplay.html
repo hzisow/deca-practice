@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roleplay Practice - DECA Practice</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand">
+      <a href="/">DECA Practice</a>
+    </div>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/roleplay" class="active">Roleplay Practice</a>
+      <a href="/study">Study PIs</a>
+    </div>
+  </nav>
+
+  <main class="roleplay-container">
+    <!-- API Key Setup -->
+    <div id="api-key-section" class="api-key-section">
+      <div class="api-key-card">
+        <h2>Setup Required</h2>
+        <p>Enter your Anthropic API key to enable AI-powered roleplay generation and grading.
+           Your key is stored only in your browser's local storage and sent directly to the server.</p>
+        <div class="input-group">
+          <input type="password" id="api-key-input" placeholder="sk-ant-..." autocomplete="off">
+          <button id="save-api-key" class="btn btn-primary">Save Key</button>
+        </div>
+        <p class="hint">Don't have a key? Get one at <a href="https://console.anthropic.com/" target="_blank" rel="noopener">console.anthropic.com</a></p>
+        <p class="hint">If the server has an ANTHROPIC_API_KEY environment variable set, you can skip this step.</p>
+        <button id="skip-api-key" class="btn btn-secondary">Skip (Use Server Key)</button>
+      </div>
+    </div>
+
+    <!-- Phase 0: Generate -->
+    <div id="generate-section" class="section hidden">
+      <h1>Roleplay Practice</h1>
+      <p class="section-description">Generate a DECA Principles of Finance roleplay scenario in the official format. You'll get 10 minutes to prepare and 10 minutes to present your solution.</p>
+
+      <div class="generate-options">
+        <label for="instructional-area-select">Instructional Area (optional):</label>
+        <select id="instructional-area-select">
+          <option value="random">Random</option>
+        </select>
+      </div>
+
+      <button id="generate-btn" class="btn btn-primary btn-large">Generate Roleplay</button>
+      <div id="generate-loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Generating your roleplay scenario...</p>
+      </div>
+    </div>
+
+    <!-- Phase 1: Prep -->
+    <div id="prep-section" class="section hidden">
+      <div class="timer-bar">
+        <div class="timer-label">PREPARATION TIME</div>
+        <div class="timer-display" id="prep-timer">10:00</div>
+        <div class="timer-progress">
+          <div class="timer-progress-bar" id="prep-progress-bar"></div>
+        </div>
+      </div>
+
+      <div class="roleplay-document">
+        <div class="document-header">
+          <h2 id="event-name">PRINCIPLES OF FINANCE</h2>
+          <div class="document-meta">
+            <span id="event-number" class="event-badge"></span>
+          </div>
+        </div>
+
+        <div class="document-section">
+          <h3>INSTRUCTIONAL AREA</h3>
+          <p id="instructional-area-display"></p>
+        </div>
+
+        <div class="document-section">
+          <h3>PERFORMANCE INDICATORS</h3>
+          <ol id="performance-indicators-list" class="pi-list"></ol>
+        </div>
+
+        <div class="document-section">
+          <h3>21st CENTURY SKILLS</h3>
+          <ul class="century-skills-list">
+            <li>Reason effectively and use systems thinking</li>
+            <li>Make judgments and decisions, and solve problems</li>
+            <li>Communicate clearly</li>
+            <li>Show evidence of creativity</li>
+          </ul>
+        </div>
+
+        <div class="document-section">
+          <h3>EVENT SITUATION</h3>
+          <div id="event-situation" class="event-situation-text"></div>
+        </div>
+      </div>
+
+      <div class="notes-section">
+        <h3>Your Notes</h3>
+        <textarea id="prep-notes" placeholder="Use this space to organize your thoughts, outline your presentation, and plan how to address each performance indicator..."></textarea>
+      </div>
+
+      <button id="start-presentation-btn" class="btn btn-primary btn-large">Start Presentation &rarr;</button>
+    </div>
+
+    <!-- Phase 2: Present -->
+    <div id="present-section" class="section hidden">
+      <div class="timer-bar timer-bar-present">
+        <div class="timer-label">PRESENTATION TIME</div>
+        <div class="timer-display" id="present-timer">10:00</div>
+        <div class="timer-progress">
+          <div class="timer-progress-bar" id="present-progress-bar"></div>
+        </div>
+      </div>
+
+      <div class="present-layout">
+        <div class="present-sidebar">
+          <h3>Performance Indicators</h3>
+          <ol id="present-pi-list" class="pi-list pi-list-compact"></ol>
+          <h3>Your Notes</h3>
+          <div id="present-notes-display" class="notes-display"></div>
+        </div>
+
+        <div class="present-main">
+          <h2>Your Presentation</h2>
+          <p class="present-instruction">
+            Type your presentation response below. Address each performance indicator
+            and provide a solution to the event situation. The judge (AI) will evaluate your response.
+          </p>
+          <textarea id="presentation-response" placeholder="Begin your presentation here. Address each performance indicator and present your solution to the situation...
+
+Example opening: 'Thank you for meeting with me today. I'd like to discuss...'"></textarea>
+
+          <button id="submit-presentation-btn" class="btn btn-primary btn-large">Submit for Evaluation</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Phase 3: Results -->
+    <div id="results-section" class="section hidden">
+      <h1>Evaluation Results</h1>
+
+      <div id="results-loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>The judge is evaluating your presentation...</p>
+      </div>
+
+      <div id="results-content" class="hidden">
+        <div class="score-overview">
+          <div class="overall-score">
+            <div class="score-circle">
+              <span id="overall-score-value">0</span>
+              <span class="score-max">/100</span>
+            </div>
+            <span class="score-label">Overall Score</span>
+          </div>
+
+          <div class="score-breakdown">
+            <div class="score-category">
+              <div class="score-category-header">
+                <span>Performance Indicators</span>
+                <span id="pi-score" class="category-score">0/50</span>
+              </div>
+              <div class="score-bar"><div id="pi-score-bar" class="score-bar-fill"></div></div>
+            </div>
+            <div class="score-category">
+              <div class="score-category-header">
+                <span>21st Century Skills</span>
+                <span id="skills-score" class="category-score">0/30</span>
+              </div>
+              <div class="score-bar"><div id="skills-score-bar" class="score-bar-fill"></div></div>
+            </div>
+            <div class="score-category">
+              <div class="score-category-header">
+                <span>Presentation Quality</span>
+                <span id="presentation-score" class="category-score">0/20</span>
+              </div>
+              <div class="score-bar"><div id="presentation-score-bar" class="score-bar-fill"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feedback-section">
+          <h2>Detailed Feedback</h2>
+          <div id="detailed-feedback" class="feedback-text"></div>
+        </div>
+
+        <div class="feedback-section">
+          <h2>Performance Indicator Breakdown</h2>
+          <div id="pi-feedback" class="pi-feedback-list"></div>
+        </div>
+
+        <div class="feedback-section">
+          <h2>Suggestions for Improvement</h2>
+          <div id="improvement-suggestions" class="feedback-text"></div>
+        </div>
+
+        <button id="new-roleplay-btn" class="btn btn-primary btn-large">Practice Another Roleplay</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>DECA Practice Tool &mdash; Not affiliated with DECA Inc. For educational use only.</p>
+  </footer>
+
+  <script src="/js/roleplay.js"></script>
+</body>
+</html>

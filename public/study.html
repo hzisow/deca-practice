@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Performance Indicators - DECA Practice</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand">
+      <a href="/">DECA Practice</a>
+    </div>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/roleplay">Roleplay Practice</a>
+      <a href="/study" class="active">Study PIs</a>
+    </div>
+  </nav>
+
+  <main class="study-container">
+    <div class="study-header">
+      <h1>Performance Indicators</h1>
+      <p>Principles of Finance &mdash; Study and review all performance indicators organized by instructional area and tier.</p>
+    </div>
+
+    <div class="study-controls">
+      <div class="study-tabs">
+        <button class="tab-btn active" data-tab="browse">Browse All</button>
+        <button class="tab-btn" data-tab="flashcards">Flashcards</button>
+        <button class="tab-btn" data-tab="quiz">Quiz</button>
+      </div>
+
+      <div class="study-filters">
+        <label for="tier-filter">Tier:</label>
+        <select id="tier-filter">
+          <option value="all">All Tiers</option>
+          <option value="tier1">Tier 1: Business Administration Core</option>
+          <option value="tier2">Tier 2: Finance Career Cluster</option>
+        </select>
+
+        <label for="area-filter">Instructional Area:</label>
+        <select id="area-filter">
+          <option value="all">All Areas</option>
+        </select>
+
+        <label for="level-filter">Level:</label>
+        <select id="level-filter">
+          <option value="all">All Levels</option>
+          <option value="PQ">PQ - Prerequisite</option>
+          <option value="CS">CS - Career Sustaining</option>
+          <option value="SP">SP - Specialist</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Browse Tab -->
+    <div id="browse-tab" class="tab-content active">
+      <div id="pi-list-container" class="pi-browse-list"></div>
+    </div>
+
+    <!-- Flashcards Tab -->
+    <div id="flashcards-tab" class="tab-content hidden">
+      <div class="flashcard-controls">
+        <span id="flashcard-counter">0 / 0</span>
+        <button id="shuffle-btn" class="btn btn-secondary">Shuffle</button>
+      </div>
+
+      <div class="flashcard-area">
+        <div id="flashcard" class="flashcard" tabindex="0">
+          <div class="flashcard-inner">
+            <div class="flashcard-front">
+              <p id="flashcard-front-text">Click to flip</p>
+              <span class="flashcard-hint">Click or press Space to reveal</span>
+            </div>
+            <div class="flashcard-back">
+              <p id="flashcard-back-text"></p>
+              <span class="flashcard-area-tag" id="flashcard-area-tag"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flashcard-nav">
+        <button id="prev-card-btn" class="btn btn-secondary">&larr; Previous</button>
+        <div class="flashcard-rating">
+          <button class="rate-btn" data-rating="hard">Hard</button>
+          <button class="rate-btn" data-rating="okay">Okay</button>
+          <button class="rate-btn" data-rating="easy">Easy</button>
+        </div>
+        <button id="next-card-btn" class="btn btn-secondary">Next &rarr;</button>
+      </div>
+    </div>
+
+    <!-- Quiz Tab -->
+    <div id="quiz-tab" class="tab-content hidden">
+      <div id="quiz-setup" class="quiz-setup">
+        <h2>Quiz Setup</h2>
+        <div class="quiz-options">
+          <label>
+            Number of questions:
+            <select id="quiz-count">
+              <option value="5">5</option>
+              <option value="10" selected>10</option>
+              <option value="20">20</option>
+              <option value="all">All</option>
+            </select>
+          </label>
+          <label>
+            Question type:
+            <select id="quiz-type">
+              <option value="identify">Identify the PI from description</option>
+              <option value="describe">Describe what the PI means</option>
+              <option value="area">Match PI to instructional area</option>
+              <option value="mixed">Mixed</option>
+            </select>
+          </label>
+        </div>
+        <button id="start-quiz-btn" class="btn btn-primary">Start Quiz</button>
+      </div>
+
+      <div id="quiz-active" class="hidden">
+        <div class="quiz-progress">
+          <span id="quiz-progress-text">Question 1 / 10</span>
+          <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill" class="quiz-progress-fill"></div>
+          </div>
+          <span id="quiz-score-display" class="quiz-score">Score: 0/0</span>
+        </div>
+
+        <div id="quiz-question-area" class="quiz-question-area">
+          <h3 id="quiz-question"></h3>
+          <div id="quiz-options-container" class="quiz-options"></div>
+          <div id="quiz-feedback-area" class="quiz-feedback hidden"></div>
+          <button id="quiz-next-btn" class="btn btn-primary hidden">Next Question</button>
+        </div>
+      </div>
+
+      <div id="quiz-results" class="hidden">
+        <h2>Quiz Complete!</h2>
+        <div class="quiz-final-score">
+          <span id="quiz-final-score-value">0</span>
+          <span class="quiz-final-score-total">/ <span id="quiz-final-total">0</span></span>
+        </div>
+        <p id="quiz-final-percent"></p>
+        <div id="quiz-results-detail"></div>
+        <button id="restart-quiz-btn" class="btn btn-primary">Take Another Quiz</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>DECA Practice Tool &mdash; Not affiliated with DECA Inc. For educational use only.</p>
+  </footer>
+
+  <script src="/js/study.js"></script>
+</body>
+</html>

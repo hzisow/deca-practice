@@ -1,0 +1,17 @@
+{
+  "name": "deca-practice",
+  "version": "1.0.0",
+  "description": "DECA Practice Website - Roleplay generation and performance indicators study tool",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
