@@ -1,0 +1,13 @@
+{
+  "name": "deca-practice",
+  "version": "1.0.0",
+  "description": "DECA Principles of Finance practice website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}

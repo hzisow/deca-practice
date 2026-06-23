@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DECA Practice - Principles of Finance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo" onclick="navigateTo('home')">DECA<span>Prep</span></div>
+    <ul>
+      <li><a href="#" onclick="navigateTo('home')" class="nav-link active" data-section="home">Home</a></li>
+      <li><a href="#" onclick="navigateTo('roleplay')" class="nav-link" data-section="roleplay">Roleplay</a></li>
+      <li><a href="#" onclick="navigateTo('study')" class="nav-link" data-section="study">Study PIs</a></li>
+      <li><a href="#" onclick="navigateTo('settings')" class="nav-link" data-section="settings">Settings</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOME -->
+  <div id="section-home" class="section active">
+    <div class="hero">
+      <h1>Master <span>Principles of Finance</span></h1>
+      <p>Practice DECA roleplays with AI-generated scenarios and study every performance indicator for the PFN event.</p>
+    </div>
+    <div class="cards">
+      <div class="card" onclick="navigateTo('roleplay')">
+        <div class="icon">🎭</div>
+        <h3>Roleplay Practice</h3>
+        <p>Get AI-generated roleplay scenarios in the official DECA format. Practice with a 10-minute prep timer and 10-minute presentation timer, then get graded by AI.</p>
+      </div>
+      <div class="card" onclick="navigateTo('study')">
+        <div class="icon">📚</div>
+        <h3>Performance Indicators</h3>
+        <p>Browse and study all performance indicators for Principles of Finance. Use list view or flashcard mode to master every PI.</p>
+      </div>
+    </div>
+    <div class="info-grid">
+      <div class="info-item">
+        <div class="num">10</div>
+        <div class="label">Minutes to Prepare</div>
+      </div>
+      <div class="info-item">
+        <div class="num">10</div>
+        <div class="label">Minutes to Present</div>
+      </div>
+      <div class="info-item">
+        <div class="num">130</div>
+        <div class="label">Total Points Possible</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ROLEPLAY -->
+  <div id="section-roleplay" class="section">
+    <!-- Step 1: Setup -->
+    <div id="rp-step-setup" class="rp-setup">
+      <h2>Generate a Roleplay</h2>
+      <label for="rp-area">Instructional Area</label>
+      <select id="rp-area">
+        <optgroup label="Finance Cluster">
+          <option value="Accounting">Accounting</option>
+          <option value="Banking Services">Banking Services</option>
+          <option value="Business Finance">Business Finance</option>
+          <option value="Insurance">Insurance</option>
+          <option value="Investments">Investments</option>
+        </optgroup>
+        <optgroup label="Business Administration Core">
+          <option value="Communication Skills">Communication Skills</option>
+          <option value="Customer Relations">Customer Relations</option>
+          <option value="Economics">Economics</option>
+          <option value="Emotional Intelligence">Emotional Intelligence</option>
+          <option value="Financial Analysis">Financial Analysis</option>
+          <option value="Operations">Operations</option>
+          <option value="Professional Development">Professional Development</option>
+          <option value="Strategic Management">Strategic Management</option>
+        </optgroup>
+      </select>
+      <button class="btn btn-primary" onclick="generateRoleplay()">Generate Roleplay</button>
+    </div>
+
+    <!-- Step 2: Prep -->
+    <div id="rp-step-prep" style="display:none">
+      <div class="timer-bar" id="prep-timer-bar">
+        <button class="btn btn-primary" onclick="togglePrepTimer()" id="prep-timer-btn">Start Timer</button>
+        <div class="timer-display" id="prep-timer">10:00</div>
+        <div class="timer-progress"><div class="timer-progress-fill" id="prep-progress" style="width:100%"></div></div>
+      </div>
+      <div id="rp-doc" class="rp-document"></div>
+      <h3 style="margin-top:1.5rem">Scratch Pad</h3>
+      <textarea class="scratch-pad" placeholder="Take notes here during your preparation..."></textarea>
+      <div style="margin-top:1.5rem; display:flex; gap:1rem;">
+        <button class="btn btn-primary" onclick="startPresentation()">Start Presentation</button>
+        <button class="btn btn-secondary" onclick="backToSetup()">Back</button>
+      </div>
+    </div>
+
+    <!-- Step 3: Present -->
+    <div id="rp-step-present" style="display:none">
+      <div class="timer-bar" id="present-timer-bar">
+        <button class="btn btn-primary" onclick="togglePresentTimer()" id="present-timer-btn">Start Timer</button>
+        <div class="timer-display" id="present-timer">10:00</div>
+        <div class="timer-progress"><div class="timer-progress-fill" id="present-progress" style="width:100%"></div></div>
+      </div>
+      <div class="presentation-area">
+        <h3>Your Presentation</h3>
+        <p style="color:#64748b; margin:0.5rem 0">Use the microphone or type your response below.</p>
+        <div style="display:flex; gap:0.5rem; margin:1rem 0;">
+          <button class="btn btn-primary" onclick="toggleSpeech()" id="speech-btn">🎤 Start Speaking</button>
+          <span class="speech-status off" id="speech-status">Microphone off</span>
+        </div>
+        <textarea class="transcript-box" id="transcript" placeholder="Your presentation transcript will appear here. You can also type directly..."></textarea>
+        <div style="display:flex; gap:1rem;">
+          <button class="btn btn-success" onclick="endPresentation()">End & Get Grade</button>
+          <button class="btn btn-secondary" onclick="backToPrep()">Back to Prep</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 4: Grade -->
+    <div id="rp-step-grade" style="display:none">
+      <div class="grade-results" id="grade-content"></div>
+      <div style="margin-top:1.5rem; display:flex; gap:1rem;">
+        <button class="btn btn-primary" onclick="backToSetup()">New Roleplay</button>
+      </div>
+    </div>
+
+    <!-- Loading -->
+    <div id="rp-loading" style="display:none">
+      <div class="loading">
+        <div class="spinner"></div>
+        <p id="loading-text">Generating your roleplay scenario...</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- STUDY -->
+  <div id="section-study" class="section">
+    <div class="study-header">
+      <div class="study-tabs">
+        <button class="tab-btn active" onclick="switchTier('finance')" id="tab-finance">Finance Cluster</button>
+        <button class="tab-btn" onclick="switchTier('ba-core')" id="tab-ba-core">BA Core</button>
+      </div>
+      <div class="mode-btns">
+        <button class="btn btn-primary" onclick="switchMode('list')" id="mode-list">List View</button>
+        <button class="btn btn-secondary" onclick="switchMode('flashcard')" id="mode-flashcard">Flashcards</button>
+      </div>
+    </div>
+    <input type="text" class="search-box" id="pi-search" placeholder="Search performance indicators..." oninput="filterPIs()">
+    <div id="study-list"></div>
+    <div id="study-flashcards" style="display:none"></div>
+  </div>
+
+  <!-- SETTINGS -->
+  <div id="section-settings" class="section">
+    <div class="settings-card">
+      <h2>Settings</h2>
+      <label for="api-key">Claude API Key</label>
+      <p class="hint">Your API key is stored locally in your browser and never sent to our server. It's only used to call the Claude API for roleplay generation and grading.</p>
+      <input type="password" id="api-key" placeholder="sk-ant-...">
+      <button class="btn btn-primary" onclick="saveApiKey()">Save Key</button>
+      <span class="save-msg" id="save-msg">Saved!</span>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
